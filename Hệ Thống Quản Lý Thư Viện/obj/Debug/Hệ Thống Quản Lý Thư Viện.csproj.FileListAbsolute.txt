@@ -1,0 +1,95 @@
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.exe.config
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.exe
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.pdb
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.AssemblyReference.cache
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.Properties.Resources.resources
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.GenerateResource.cache
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.CoreCompileInputs.cache
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.exe
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.pdb
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDangKy.resources
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDangNhap.resources
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.Quên_mật_khẩu.resources
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Database1.mdf
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Database1_log.ldf
+E:\DotNet\Đồ Án Hệ Thống Quản Lý Thư Viện\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLThuVien.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.AssemblyReference.cache
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.Properties.Resources.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDangKy.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDangNhap.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.GenerateResource.cache
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.CoreCompileInputs.cache
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.exe
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.pdb
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Database1.mdf
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Database1_log.ldf
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.exe.config
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.exe
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.pdb
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQuenMatKhau.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmGiaoDienDocGia.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmGiaoDienThuThu.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmTimKiem.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmHoSo.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDoiMatKhau.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmLichSuMuon.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmSachDangMuon.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLDocGia.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLSach.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLPhieuMuon.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLPhieuTra.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmThongKeDangMuon.resources
+E:\DotNet\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmThongKeDaTra.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.exe.config
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.exe
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.pdb
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.AssemblyReference.cache
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDoiMatKhau.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmGiaoDienDocGia.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmTimKiem.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmLichSuMuon.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmGiaoDienThuThu.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.Properties.Resources.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLDocGia.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLPhieuMuon.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLPhieuTra.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmHoSo.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmSachDangMuon.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmThongKeDangMuon.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmThongKeDaTra.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDangNhap.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.GenerateResource.cache
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.CoreCompileInputs.cache
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.exe
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.pdb
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.QLSach.resources
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Aspose.Words.dll
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Aspose.Words.xml
+C:\Users\Phan Gia Kiet\OneDrive\Desktop\DoAnQuanLyThuVien\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\H_ Th_ng.50379FCC.Up2Date
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.exe.config
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.exe
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Hệ Thống Quản Lý Thư Viện.pdb
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Aspose.Words.dll
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\bin\Debug\Aspose.Words.xml
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.AssemblyReference.cache
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.exe.config
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDoiMatKhau.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmGiaoDienDocGia.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmTimKiem.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmLichSuMuon.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmGiaoDienThuThu.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.Properties.Resources.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLDocGia.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLPhieuMuon.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmQLPhieuTra.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.QLSach.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmHoSo.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmSachDangMuon.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmThongKeDangMuon.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmThongKeDaTra.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ_Thống_Quản_Lý_Thư_Viện.frmDangNhap.resources
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.GenerateResource.cache
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.csproj.CoreCompileInputs.cache
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\H_ Th_ng.50379FCC.Up2Date
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.exe
+D:\HOCTAP\TTCK\CAMARLYSHOP\DOAN_(.)NET\DoAnQuanLyThuVien(chinh)\DoAn\Hệ Thống Quản Lý Thư Viện\obj\Debug\Hệ Thống Quản Lý Thư Viện.pdb

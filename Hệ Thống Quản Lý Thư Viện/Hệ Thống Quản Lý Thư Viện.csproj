@@ -1,0 +1,294 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{88297B4D-AF6B-4620-9A92-F9275C02B1DE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Hệ_Thống_Quản_Lý_Thư_Viện</RootNamespace>
+    <AssemblyName>Hệ Thống Quản Lý Thư Viện</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Aspose.Words, Version=24.12.0.0, Culture=neutral, PublicKeyToken=716fcc553a201e56, processorArchitecture=MSIL">
+      <HintPath>..\packages\Aspose.Words.24.12.0\lib\net462\Aspose.Words.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework\.NETFramework\v4.7.2\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Connection.cs" />
+    <Compile Include="DoiMatKhau.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DoiMatKhau.Designer.cs">
+      <DependentUpon>DoiMatKhau.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Giaodien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Giaodien.Designer.cs">
+      <DependentUpon>Giaodien.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Check.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Check.Designer.cs">
+      <DependentUpon>Check.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LichSuMuon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LichSuMuon.Designer.cs">
+      <DependentUpon>LichSuMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Phần mềm quản lý thư viện.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Phần mềm quản lý thư viện.Designer.cs">
+      <DependentUpon>Phần mềm quản lý thư viện.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLDocGia.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLDocGia.Designer.cs">
+      <DependentUpon>QLDocGia.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLPhieuMuon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLPhieuMuon.Designer.cs">
+      <DependentUpon>QLPhieuMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLPhieuTra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLPhieuTra.Designer.cs">
+      <DependentUpon>QLPhieuTra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="QLSach.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="QLSach.Designer.cs">
+      <DependentUpon>QLSach.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SachDangMuon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SachDangMuon.Designer.cs">
+      <DependentUpon>SachDangMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HoSo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HoSo.Designer.cs">
+      <DependentUpon>HoSo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongKeDangMuon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThongKeDangMuon.Designer.cs">
+      <DependentUpon>ThongKeDangMuon.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ThongKeDaTra.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ThongKeDaTra.Designer.cs">
+      <DependentUpon>ThongKeDaTra.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Đăng nhập.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Đăng nhập.Designer.cs">
+      <DependentUpon>Đăng nhập.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="DoiMatKhau.resx">
+      <DependentUpon>DoiMatKhau.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Giaodien.resx">
+      <DependentUpon>Giaodien.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Check.resx">
+      <DependentUpon>Check.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LichSuMuon.resx">
+      <DependentUpon>LichSuMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Phần mềm quản lý thư viện.resx">
+      <DependentUpon>Phần mềm quản lý thư viện.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="QLDocGia.resx">
+      <DependentUpon>QLDocGia.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLPhieuMuon.resx">
+      <DependentUpon>QLPhieuMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLPhieuTra.resx">
+      <DependentUpon>QLPhieuTra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="QLSach.resx">
+      <DependentUpon>QLSach.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HoSo.resx">
+      <DependentUpon>HoSo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SachDangMuon.resx">
+      <DependentUpon>SachDangMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongKeDangMuon.resx">
+      <DependentUpon>ThongKeDangMuon.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ThongKeDaTra.resx">
+      <DependentUpon>ThongKeDaTra.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Đăng nhập.resx">
+      <DependentUpon>Đăng nhập.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\21-avatar.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\account_username_people_avatar_profile_person_user_icon_258905.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\lock_padlock_password_security_icon_127151.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\internet_lock_locked_padlock_password_secure_security_icon_127100.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Email-80_icon-icons.com_57328.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cbbe720dfad485f4aa2f561959abb7b8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\36a085785eabcc6add04d35e8c97be37.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\userpassword_deusuari_787.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\deivery_market_shop_return_icon_228263.png" />
+    <None Include="Resources\tablet-reader-hand_icon-icons.com_492351.png" />
+    <None Include="Resources\construction_project_plan_building_architect_design_develop-71_icon-icons.com_60239.png" />
+    <None Include="Resources\construction_project_plan_building_architect_design_develop-61_icon-icons.com_602531.png" />
+    <None Include="Resources\construction_project_plan_building_architect_design_develop-61_icon-icons.com_60253.png" />
+    <None Include="Resources\book-6_icon-icons.com_492541.png" />
+    <None Include="Resources\users_icon-icons.com_57999.png" />
+    <None Include="Resources\tablet-reader-hand_icon-icons.com_49235.png" />
+    <None Include="Resources\stack-books-magnifier_icon-icons.com_49236.png" />
+    <None Include="Resources\child-reading-book_icon-icons.com_49243.png" />
+    <None Include="Resources\book-8_icon-icons.com_49252.png" />
+    <None Include="Resources\book-6_icon-icons.com_49254.png" />
+    <None Include="Resources\tải xuống 3.jpg" />
+    <None Include="Resources\tải xuống 2.jpg" />
+    <None Include="Resources\tải xuống.jpg" />
+    <None Include="Resources\web_magnifier_look_magnifying_seo_glass_find_search_icon_262503.png" />
+    <None Include="Resources\internet_lock_locked_padlock_password_secure_security_icon_127078.png" />
+    <None Include="Resources\id_card_person_identity_business_icon_175918.png" />
+    <None Include="Resources\user_account_off_door_arrow_leave_ui_exit_logout_icon_210826.png" />
+    <None Include="Resources\1486564398-menu2_81519.png" />
+    <None Include="Resources\tải xuống 1.gif" />
+    <None Include="Resources\tải xuống.gif" />
+    <None Include="Resources\books.gif" />
+    <None Include="Resources\In the shelves.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\user_account_off_door_arrow_leave_ui_exit_logout_icon_2108261.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\책 교육 학습 파란색 배경, 교육, 종이, 온라인 배경 일러스트 및 사진 무료 다운로드 - Pngtree.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Creative Synthesis Education Background Backgrounds _ PSD Free Download - Pikbest.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
